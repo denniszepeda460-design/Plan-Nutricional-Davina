@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Davina NutriApp</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="app-header">
+        <div class="header-content">
+            <p class="subtitle">Plan Nutricional</p>
+            <h1>Hola, Davina 👋</h1>
+            <div class="status-card">
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <section id="desayuno" class="tab-content active">
+            <h2 class="section-title">🍳 Desayunos</h2>
+            <p class="section-desc">Toque una tarjeta para ver la receta.</p>
+            
+            <div class="day-card" onclick="openRecipe('d-lunes')">
+                <div class="day-badge">Lunes</div>
+                <div class="meal-content">
+                    <h3>Revuelto Clásico</h3>
+                    <p>Huevos con vegetales y fruta.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('d-martes')">
+                <div class="day-badge">Martes</div>
+                <div class="meal-content">
+                    <h3>Omelette & Aguacate</h3>
+                    <p>Relleno de pavo y queso.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('d-miercoles')">
+                <div class="day-badge">Miércoles</div>
+                <div class="meal-content">
+                    <h3>Licuado Power</h3>
+                    <p>Leche de almendra y fresas.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+             <div class="day-card" onclick="openRecipe('d-jueves')">
+                <div class="day-badge">Jueves</div>
+                <div class="meal-content">
+                    <h3>Bowl Fresco</h3>
+                    <p>Fruta, yogurt y almendras.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('d-viernes')">
+                <div class="day-badge">Viernes</div>
+                <div class="meal-content">
+                    <h3>Típico Light</h3>
+                    <p>Huevos, queso asado y cherrys.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('d-sabado')">
+                <div class="day-badge">Sábado</div>
+                <div class="meal-content">
+                    <h3>Banana Fit</h3>
+                    <p>Solo banano, huevo y canela.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+        </section>
+
+        <section id="almuerzo" class="tab-content">
+            <h2 class="section-title">🥗 Almuerzos</h2>
+            
+            <div class="day-card" onclick="openRecipe('a-lunes')">
+                <div class="day-badge">Lunes</div>
+                <div class="meal-content">
+                    <h3>Fajitas de Pollo</h3>
+                    <p>Con vegetales salteados.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('a-martes')">
+                <div class="day-badge">Martes</div>
+                <div class="meal-content">
+                    <h3>Carne Deshilada</h3>
+                    <p>Estilo salpicón con verduras.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+            
+             <div class="day-card" onclick="openRecipe('a-miercoles')">
+                <div class="day-badge">Miércoles</div>
+                <div class="meal-content">
+                    <h3>Pollo a la Plancha</h3>
+                    <p>Con puré de papa (medido).</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('a-jueves')">
+                <div class="day-badge">Jueves</div>
+                <div class="meal-content">
+                    <h3>Pescado al Horno</h3>
+                    <p>Lonja fresca con ensalada.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('a-viernes')">
+                <div class="day-badge">Viernes</div>
+                <div class="meal-content">
+                    <h3>Ensalada César</h3>
+                    <p>Con pollo y aderezo light.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('a-sabado')">
+                <div class="day-badge">Sábado</div>
+                <div class="meal-content">
+                    <h3>Carne Asada</h3>
+                    <p>Parrillada casera.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+        </section>
+
+        <section id="cena" class="tab-content">
+            <h2 class="section-title">🌙 Cenas</h2>
+            
+            <div class="day-card" onclick="openRecipe('c-lunes')">
+                <div class="day-badge">Lunes</div>
+                <div class="meal-content">
+                    <h3>Atún Fresco</h3>
+                    <p>Ensalada rápida de atún.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('c-martes')">
+                <div class="day-badge">Martes</div>
+                <div class="meal-content">
+                    <h3>Tacos de Lechuga</h3>
+                    <p>Sin tortilla, pura proteína.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+             <div class="day-card" onclick="openRecipe('c-miercoles')">
+                <div class="day-badge">Miércoles</div>
+                <div class="meal-content">
+                    <h3>Pizza Keto</h3>
+                    <p>Base de jamón y queso.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('c-jueves')">
+                <div class="day-badge">Jueves</div>
+                <div class="meal-content">
+                    <h3>Huevos Divorciados</h3>
+                    <p>Salsa roja y verde.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('c-viernes')">
+                <div class="day-badge">Viernes</div>
+                <div class="meal-content">
+                    <h3>Cena Típica</h3>
+                    <p>Cuajada y aguacate.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+
+            <div class="day-card" onclick="openRecipe('c-sabado')">
+                <div class="day-badge">Sábado</div>
+                <div class="meal-content">
+                    <h3>Pollo Limón</h3>
+                    <p>Salteado cítrico.</p>
+                </div>
+                <div class="arrow">→</div>
+            </div>
+        </section>
+
+        <section id="super" class="tab-content">
+            <h2 class="section-title">🛒 Super a Domicilio</h2>
+            <p class="section-desc">Toca las categorías para ver la lista.</p>
+
+            <div class="category-header" onclick="toggleList(this)">
+                <span>🥦 Frutas y Verduras</span>
+                <span class="arrow-icon">▼</span>
+            </div>
+            <div class="shopping-list">
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Bananos (12-15 unds) <small>Mitad verdes.</small></span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Manzanas/Peras (10 unds)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Papaya o Melón (1 grande)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Aguacates (6-8 unds) <small>Sazones.</small></span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Tomates (20 unds)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Pepinos (6-8 unds)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Lechuga Romana (3 cabezas)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Cebolla, Chile, Cilantro</span>
+                </label>
+                 <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Limones (1 malla)</span>
+                </label>
+            </div>
+
+            <div class="category-header" onclick="toggleList(this)">
+                <span>🥩 Carnes (Congelar)</span>
+                <span class="arrow-icon">▼</span>
+            </div>
+            <div class="shopping-list">
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Pechuga de Pollo (5 lbs)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Carne de Res Magra (2-3 lbs)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Tilapia / Pescado (2 lbs)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Fresas Congeladas (Opcional)</span>
+                </label>
+            </div>
+
+            <div class="category-header" onclick="toggleList(this)">
+                <span>🧀 Lácteos y Despensa</span>
+                <span class="arrow-icon">▼</span>
+            </div>
+            <div class="shopping-list">
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Huevos (1 Cartón de 30)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Queso Mozzarella (2 lbs)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Jamón de Pavo (3 packs)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Yogurt Griego (2 botes 1L)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Atún en Agua (6-8 latas)</span>
+                </label>
+                <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Leche (2 cartones)</span>
+                </label>
+                 <label class="check-item">
+                    <input type="checkbox">
+                    <span class="text">Extras (Aceite, Stevia, Té)</span>
+                </label>
+            </div>
+        </section>
+
+        <div class="spacer"></div>
+    </div>
+
+    <div id="recipe-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="close-btn" onclick="closeRecipe()">×</button>
+            <div class="modal-header">
+                <h2 id="modal-title">Título</h2>
+                <span class="modal-tag">Sin Harinas</span>
+            </div>
+            
+            <div class="modal-body">
+                <h4>🥩 Ingredientes</h4>
+                <ul id="modal-ingredients"></ul>
+
+                <h4>🔪 Preparación</h4>
+                <p id="modal-prep"></p>
+
+                <div class="tip-box">
+                    <strong>Tip:</strong> <span id="modal-tip"></span>
+                </div>
+            </div>
+            <button class="action-btn" onclick="closeRecipe()">¡Entendido!</button>
+        </div>
+    </div>
+
+    <nav class="bottom-nav">
+        <button class="nav-item active" onclick="switchTab('desayuno')">
+            <span class="icon">🍳</span>
+            <span class="text">Desayuno</span>
+        </button>
+        <button class="nav-item" onclick="switchTab('almuerzo')">
+            <span class="icon">🥗</span>
+            <span class="text">Almuerzo</span>
+        </button>
+        <button class="nav-item" onclick="switchTab('cena')">
+            <span class="icon">🌙</span>
+            <span class="text">Cena</span>
+        </button>
+        <button class="nav-item" onclick="switchTab('super')">
+            <span class="icon">🛒</span>
+            <span class="text">Super</span>
+        </button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
